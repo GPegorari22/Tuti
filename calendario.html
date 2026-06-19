@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tüti | Calendário</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-calendario">
+    <section class="secao-principal">
+        <header>
+            <img src="img/logo.png" alt="Logo da Tüti" class="logo-header">
+            <nav>
+                <ul>
+                    <li><a href="index.html">
+                        <img src="img/home.svg" alt="" class="icone-header" id="home">
+                        <p class="p-desativado">Início</p>
+                    </a></li>
+                    <li><a href="favoritos.html">
+                        <img src="img/favorites.svg" alt="" class="icone-header" id="favorites">
+                        <p class="p-desativado">Favoritos</p>
+                    </a></li>
+                    <li><a href="calendario.html" aria-current="page">
+                        <img src="img/calendar.svg" alt="" class="icone-header" id="calendar">
+                        <p class="p-desativado">Cronograma</p>
+                    </a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="calendario-main">
+            <section class="calendario-painel" aria-labelledby="calendario-titulo">
+                <div class="calendario-topo">
+                    <button class="calendario-seta calendario-anterior" type="button" aria-label="Mês anterior"></button>
+                    <h1 id="calendario-titulo">junho, 2026</h1>
+                    <button class="calendario-seta calendario-proximo" type="button" aria-label="Próximo mês"></button>
+                </div>
+
+                <div class="calendario-ferramentas" aria-label="Filtros do calendário">
+                    <button class="calendario-hoje" type="button">Hoje</button>
+                    <label class="calendario-mes-rapido">
+                        <span>Ver mês</span>
+                        <select class="calendario-seletor-mes" aria-label="Selecionar mês"></select>
+                    </label>
+                    <div class="calendario-filtros"></div>
+                    <button class="calendario-limpar-notas" type="button">Limpar anotações</button>
+                </div>
+
+                <div class="calendario-layout">
+                    <div class="calendario-area">
+                        <div class="calendario-semana" aria-hidden="true">
+                            <span>D</span>
+                            <span>S</span>
+                            <span>T</span>
+                            <span>Q</span>
+                            <span>Q</span>
+                            <span>S</span>
+                            <span>S</span>
+                        </div>
+
+                        <div class="calendario-grade" aria-label="Dias do mês"></div>
+                    </div>
+
+                    <aside class="calendario-lateral" aria-label="Eventos do dia selecionado">
+                        <div class="calendario-eventos" aria-live="polite"></div>
+
+                        <form class="calendario-nota-form">
+                            <label for="calendario-nota">Anotação do dia</label>
+                            <div>
+                                <input id="calendario-nota" type="text" placeholder="Ex.: revisar Modernismo..." disabled>
+                                <button type="submit" disabled>Salvar</button>
+                            </div>
+                        </form>
+                    </aside>
+                </div>
+            </section>
+        </main>
+    </section>
+
+    <script src="js/calendario.js"></script>
+</body>
+</html>

@@ -1,0 +1,348 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tüti</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section class="secao-principal">
+        <header>
+            <img src="img/logo.png" alt="Logo da Tüti" class="logo-header">
+            <nav>
+                <ul>
+                    <li><a href="index.html">
+                            <img src="img/home.svg" alt="" class="icone-header" id="home">
+                            <p class="p-desativado">Início</p>
+                        </a></li>
+                    <li><a href="favoritos.html">
+                            <img src="img/favorites.svg" alt="" class="icone-header" id="favorites">
+                            <p class="p-desativado">Favoritos</p>
+                        </a></li>
+                    <li><a href="calendario.html">
+                            <img src="img/calendar.svg" alt="" class="icone-header" id="calendar">
+                            <p class="p-desativado">Cronograma</p>
+                        </a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="elementos-fundo-site" aria-hidden="true">
+            <img class="elemento-fundo elemento-fundo-bussola" src="img/elementos-paginalivro/bussola-geografia.png" alt="">
+            <img class="elemento-fundo elemento-fundo-ampulheta" src="img/elementos-paginalivro/ampulheta-cancao.png" alt="">
+            <img class="elemento-fundo elemento-fundo-cartas" src="img/elementos-paginalivro/cartas-memoria.png" alt="">
+            <img class="elemento-fundo elemento-fundo-estrelas" src="img/elementos-paginalivro/estrelas-nebulosas.png" alt="">
+            <img class="elemento-fundo elemento-fundo-flor" src="img/elementos-paginalivro/flor-visao.png" alt="">
+            <img class="elemento-fundo elemento-fundo-papiro" src="img/elementos-paginalivro/papiro-opusculo.png" alt="">
+            <img class="elemento-fundo elemento-fundo-coracao" src="img/elementos-paginalivro/coracao-balada.png" alt="">
+        </div>
+
+        <main>
+
+            <section class="carrosel" data-aos="fade-down" data-aos-duration="900">
+                <h1>Análises que vão além da leitura</h1>
+
+                <div class="carrosel-palco" data-aos="zoom-in" data-aos-delay="150" data-aos-duration="850">
+                    <article class="livro-card" data-obra="nebulosas">
+                        <img src="img/carrosel-img/nebulosas.jpg" alt="Capa do livro Nebulosas">
+                    </article>
+                    <article class="livro-card" data-obra="paixao-segundo-gh">
+                        <img src="img/carrosel-img/paixao.jpg" alt="Capa do livro A paixão segundo G.H.">
+                    </article>
+                    <article class="livro-card" data-obra="a-visao-das-plantas">
+                        <img src="img/carrosel-img/plantas.jpg" alt="Capa do livro A visão das plantas">
+                    </article>
+                    <article class="livro-card" data-obra="caminho-de-pedras">
+                        <img src="img/carrosel-img/pedras.jpg" alt="Capa do livro Caminho de pedras">
+                    </article>
+                    <article class="livro-card" data-obra="balada-de-amor-ao-vento">
+                        <img src="img/carrosel-img/71ppoL8T3gL.jpg" alt="Capa do livro Balada de amor ao vento">
+                    </article>
+                </div>
+
+                <p class="texto-carrosel" data-aos="fade-up" data-aos-delay="250" data-aos-duration="800">
+                    Mais do que resumos, este projeto transforma literatura em experiência. Explore análises críticas,
+                    temas recorrentes, conexões filosóficas e ferramentas de estudo voltadas para vestibulares.
+                </p>
+            </section>
+
+            <section class="progresso-usuario" data-aos="fade-up" data-aos-duration="850">
+                <div class="progresso-card">
+                    <div class="progresso-topo">
+                        <div>
+                            <span>Seu percurso</span>
+                            <h2>Progresso de estudo</h2>
+                        </div>
+                        <strong data-progresso-percentual>0%</strong>
+                    </div>
+
+                    <div class="progresso-barra" aria-label="Progresso nas obras">
+                        <span data-progresso-barra></span>
+                    </div>
+
+                    <div class="progresso-metricas">
+                        <article>
+                            <strong data-progresso-obras>0/9</strong>
+                            <span>análises concluídas</span>
+                        </article>
+                        <article>
+                            <strong data-progresso-flashcards>0</strong>
+                            <span>flashcards certos</span>
+                        </article>
+                    </div>
+
+                    <div class="progresso-rodape">
+                        <div>
+                            <span>Próximas obras</span>
+                            <ul data-progresso-lista></ul>
+                        </div>
+                        <div class="progresso-acoes">
+                            <a href="paginas-livro/cancao-para-ninar.html" data-progresso-continuar>Continuar</a>
+                            <button type="button" data-progresso-limpar>Limpar</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="recomendacoes" data-aos="fade-up">
+                <h2>Recomendações da Tüti</h2>
+
+                <div class="recomendacoes-conteudo" data-aos="fade-up" data-aos-delay="120">
+                    <button class="seta-recomendacao seta-esquerda" type="button"
+                        aria-label="Recomendação anterior"></button>
+
+                    <div class="recomendacoes-janela">
+                        <div class="recomendacoes-livros"></div>
+                    </div>
+
+                    <button class="seta-recomendacao seta-direita" type="button"
+                        aria-label="Próxima recomendação"></button>
+                </div>
+
+                <p class="titulo-recomendacao">“Caminho de pedras”</p>
+            </section>
+
+            <section class="banner-clube" aria-label="Clube do livro" data-aos="zoom-in" data-aos-duration="850">
+                <a href="https://wa.me/5516981964333" target="_blank" rel="noopener noreferrer"
+                    aria-label="Entrar no grupo pelo WhatsApp">
+                    <img src="img/banner-clube.png"
+                    alt="Clube do livro: partilhe interpretações, descubra novos olhares e mergulhe nas entrelinhas das obras da Fuvest.">
+                </a>
+            </section>
+
+            <section class="outros-titulos" id="outros-titulos" data-aos="fade-up">
+                <h2>Explore outros títulos</h2>
+
+                <div class="outros-titulos-lista">
+                    <article class="outro-titulo-card" data-aos="fade-up" data-aos-delay="0">
+                        <a href="paginas-livro/cancao-para-ninar.html">
+                            <img src="img/outras capas/ninar.png" alt="Capa do livro Canção para ninar menino grande">
+                            <h3>“Canção para ninar menino grande”</h3>
+                        </a>
+                    </article>
+
+                    <article class="outro-titulo-card" data-aos="fade-up" data-aos-delay="100">
+                        <a href="paginas-livro/opusculo.html">
+                            <img src="img/outras capas/opusculo.png" alt="Capa do livro Opúsculo Humanitário">
+                            <h3>“Opúsculo Humanitário”</h3>
+                        </a>
+                    </article>
+
+                    <article class="outro-titulo-card" data-aos="fade-up" data-aos-delay="200">
+                        <a href="paginas-livro/memorias-de-martha.html">
+                            <img src="img/outras capas/memorias.png" alt="Capa do livro Memórias de Martha">
+                            <h3>“Memórias de Martha”</h3>
+                        </a>
+                    </article>
+
+                    <article class="outro-titulo-card" data-aos="fade-up" data-aos-delay="300">
+                        <a href="paginas-livro/geografia.html">
+                            <img src="img/outras capas/geografia.png" alt="Capa do livro Geografia">
+                            <h3>“Geografia”</h3>
+                        </a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="contagem-fuvest" data-aos="fade-up">
+                <div class="contagem-card" data-aos="flip-up" data-aos-duration="850">
+                    <img src="img/fuvest.png" alt="Logo da Fuvest" class="logo-fuvest">
+
+                    <div class="contagem-conteudo">
+                        <h2>Contagem regressiva</h2>
+
+                        <div class="contagem-grupos">
+                            <div class="contagem-grupo">
+                                <div class="digitos-contagem" aria-label="Dias restantes">
+                                    <span data-contagem="dias-centena">0</span>
+                                    <span data-contagem="dias-dezena">0</span>
+                                    <span data-contagem="dias-unidade">0</span>
+                                </div>
+                                <p>Dias</p>
+                            </div>
+
+                            <div class="contagem-grupo">
+                                <div class="digitos-contagem" aria-label="Horas restantes">
+                                    <span data-contagem="horas-dezena">0</span>
+                                    <span data-contagem="horas-unidade">0</span>
+                                </div>
+                                <p>Horas</p>
+                            </div>
+
+                            <div class="contagem-grupo">
+                                <div class="digitos-contagem" aria-label="Minutos restantes">
+                                    <span data-contagem="minutos-dezena">0</span>
+                                    <span data-contagem="minutos-unidade">0</span>
+                                </div>
+                                <p>Minutos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="autoras-favoritas" data-aos="fade-up">
+                <h2>Autoras favoritas</h2>
+
+                <div class="autoras-carrosel" data-aos="fade-up" data-aos-delay="120">
+                    <button class="seta-autora seta-autora-esquerda" type="button"
+                        aria-label="Autora anterior"></button>
+
+                    <div class="autoras-janela">
+                        <div class="autoras-trilho"></div>
+                    </div>
+
+                    <button class="seta-autora seta-autora-direita" type="button" aria-label="Próxima autora"></button>
+                </div>
+
+            </section>
+        </main>
+
+        <footer class="rodape-tuti" data-aos="fade-up">
+            <div class="rodape-caixa">
+                <div class="rodape-painel">
+                    <img src="img/tuti.png" alt="Tüti" class="rodape-logo">
+                    <img src="img/tuti-big.png" alt="" class="rodape-personagem" aria-hidden="true">
+
+                    <p class="rodape-frase">Mergulhe nas entrelinhas</p>
+
+                    <div class="rodape-miolo">
+                        <nav class="rodape-links" aria-label="Links do rodapé">
+                            <a href="index.html">Início <span aria-hidden="true">&#8599;</span></a>
+                            <a href="#" class="abrir-flashcards">Flashcards <span aria-hidden="true">&#8599;</span></a>
+                            <a href="calendario.html">Cronograma <span aria-hidden="true">&#8599;</span></a>
+                            <a href="#outros-titulos">Obras <span aria-hidden="true">&#8599;</span></a>
+                        </nav>
+
+                        <div class="rodape-centro">
+                            <a href="#" class="rodape-duvidas">
+                                <span>Central de dúvidas</span>
+                                <span class="rodape-duvidas-seta" aria-hidden="true"></span>
+                            </a>
+
+                            <div class="rodape-redes" aria-label="Redes sociais">
+                                <a href="#" aria-label="Instagram">
+                                    <img src="img/redes%20sociais/34.png" alt="">
+                                </a>
+                                <a href="https://wa.me/5516981964333" target="_blank" rel="noopener noreferrer"
+                                    aria-label="WhatsApp">
+                                    <img src="img/redes%20sociais/35.png" alt="">
+                                </a>
+                                <a href="#" aria-label="Facebook">
+                                    <img src="img/redes%20sociais/36.png" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="rodape-copy">&copy; 2026 Tüti — Projeto acadêmico desenvolvido para
+                    análise crítica das obras da Fuvest.</p>
+            </div>
+        </footer>
+
+        <aside class="atalhos-tuti-ia atalhos-so-flashcards" aria-label="Atalho de Flashcards">
+            <button class="atalho-ia atalho-flash" type="button" aria-label="Flashcards">
+                <span>Flashcards</span>
+                <img src="img/tuti-ia/flash.png" alt="">
+            </button>
+        </aside>
+
+        <section class="flashcards-modal" aria-label="Flashcards" aria-hidden="true">
+            <div class="flashcards-conteudo">
+                <div class="flashcards-cabecalho">
+                    <h2>Flashcards</h2>
+                    <button class="flashcards-fechar" type="button" aria-label="Fechár flashcards"></button>
+                </div>
+
+                <div class="flashcards-corpo">
+                    <div class="flashcards-selecao">
+                        <p>Escolha uma obra</p>
+                        <div class="flashcards-livros"></div>
+                    </div>
+
+                    <div class="flashcards-contador" aria-live="polite">
+                        <span data-flashcard-posicao>1/1</span>
+                        <strong><span data-flashcard-acertos>0</span> acertos</strong>
+                        <strong><span data-flashcard-erros>0</span> erros</strong>
+                    </div>
+
+                    <article class="flashcard" aria-live="polite">
+                        <span class="flashcard-lado">Frente</span>
+                        <p class="flashcard-texto"></p>
+                        <button class="flashcard-virar" type="button">
+                            <span aria-hidden="true">&#8644;</span>
+                            <span>Ir para o verso</span>
+                        </button>
+                    </article>
+
+                    <div class="flashcards-acoes">
+                        <button class="flashcard-erro" type="button">
+                            <span aria-hidden="true">×</span>
+                            <span>Errei</span>
+                        </button>
+                        <button class="flashcard-acerto" type="button">
+                            <span aria-hidden="true">✓</span>
+                            <span>Acertei</span>
+                        </button>
+                    </div>
+
+                    <div class="flashcard-explicacao" aria-live="polite"></div>
+
+                    <button class="flashcard-proximo" type="button">
+                        <span>Próximo flashcard</span>
+                        <span aria-hidden="true">›</span>
+                    </button>
+
+                    <article class="flashcards-resultado" aria-live="polite">
+                        <span>Resultado final</span>
+                        <h3 data-flashcard-resultado-titulo>Rodada concluída</h3>
+                        <div>
+                            <strong><span data-flashcard-total-acertos>0</span> acertos</strong>
+                            <strong><span data-flashcard-total-erros>0</span> erros</strong>
+                        </div>
+                        <button class="flashcard-refazer" type="button">Refazer flashcards</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: false,
+            offset: 90
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

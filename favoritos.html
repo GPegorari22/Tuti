@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tüti | Favoritos</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-favoritos">
+    <section class="secao-principal">
+        <header>
+            <img src="img/logo.png" alt="Logo da Tüti" class="logo-header">
+            <nav>
+                <ul>
+                    <li><a href="index.html">
+                        <img src="img/home.svg" alt="" class="icone-header" id="home">
+                        <p class="p-desativado">Início</p>
+                    </a></li>
+                    <li><a href="favoritos.html" aria-current="page">
+                        <img src="img/favorites.svg" alt="" class="icone-header" id="favorites">
+                        <p class="p-desativado">Favoritos</p>
+                    </a></li>
+                    <li><a href="calendario.html">
+                        <img src="img/calendar.svg" alt="" class="icone-header" id="calendar">
+                        <p class="p-desativado">Cronograma</p>
+                    </a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="favoritos-main">
+            <section class="favoritos-palco" aria-labelledby="titulo-favoritos">
+                <div class="favoritos-titulo">
+                    <span aria-hidden="true">&#9733;</span>
+                    <h1 id="titulo-favoritos">Obras favoritas</h1>
+                    <span aria-hidden="true">&#9733;</span>
+                </div>
+
+                <p class="favoritos-instrucao">
+                    Arraste os livros de que você mais gosta para montar seu pódio!
+                </p>
+
+                <div class="favoritos-podio" aria-label="Pódio de obras favoritas">
+                    <div class="favorito-slot favorito-slot-menor" data-slot="1" aria-label="Segundo lugar">
+                        <span>2</span>
+                    </div>
+                    <div class="favorito-slot favorito-slot-maior" data-slot="0" aria-label="Primeiro lugar">
+                        <span>1</span>
+                    </div>
+                    <div class="favorito-slot favorito-slot-menor" data-slot="2" aria-label="Terceiro lugar">
+                        <span>3</span>
+                    </div>
+                </div>
+
+                <div class="favoritos-estante" aria-label="Livros disponíveis">
+                    <div class="favoritos-prateleira">
+                        <div class="favoritos-livros">
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="cancao">
+                                <img src="img/mockups/cancao-mockup.png" alt="Canção para ninar menino grande">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="opusculo">
+                                <img src="img/mockups/opusculo-mockup.png" alt="Opúsculo Humanitário">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="memorias">
+                                <img src="img/mockups/memorias-mockup.png" alt="Memórias de Martha">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="plantas">
+                                <img src="img/mockups/plantas-mockup.png" alt="A visão das plantas">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="favoritos-prateleira">
+                        <div class="favoritos-livros">
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="balada">
+                                <img src="img/mockups/balada-mockup.png" alt="Balada de amor ao vento">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="nebulosas">
+                                <img src="img/mockups/nebulosas-mockup.png" alt="Nebulosas">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="caminho">
+                                <img src="img/mockups/caminho-mockup.png" alt="Caminho de pedras">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="paixao">
+                                <img src="img/mockups/paixao-mockup.png" alt="A paixão segundo G.H.">
+                            </button>
+                            <button class="favorito-livro" type="button" draggable="true" data-livro="geografia">
+                                <img src="img/mockups/geografia-mockup.png" alt="Geografia">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </section>
+
+    <script src="js/favoritos.js"></script>
+</body>
+</html>
